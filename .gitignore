@@ -1,0 +1,13 @@
+# Виртуальное окружение
+venv/
+main/venv/
+
+# Служебные файлы IDE
+*.pyc
+__pycache__/
+.idea/
+.vscode/
+
+# ОС-мусор
+.DS_Store
+Thumbs.db
